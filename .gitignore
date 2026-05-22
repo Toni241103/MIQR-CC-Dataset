@@ -4,3 +4,14 @@ data/
 __pycache__/
 .venv/
 .env
+
+# Datasets (descarregar do Figshare e correr split_dataset.ipynb)
+training/dataset/
+data/
+
+# Pesos de modelos
+training/models/*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
